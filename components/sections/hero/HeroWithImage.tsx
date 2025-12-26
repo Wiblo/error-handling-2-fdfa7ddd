@@ -43,10 +43,10 @@ export function HeroWithImage({
 
   return (
     <main className={cn(sizeClasses[size], className)}>
-      <div className="relative flex w-full flex-1 flex-col overflow-hidden rounded-4xl bg-black">
+      <div className="relative flex w-full flex-1 flex-col overflow-hidden rounded-lg bg-black border-4 border-primary shadow-2xl">
         {/* Background Image */}
         {backgroundImage && (
-          <div className="absolute h-full w-full overflow-hidden rounded-4xl">
+          <div className="absolute h-full w-full overflow-hidden rounded-lg">
             <Image
               src={backgroundImage}
               alt={backgroundImageAlt}
@@ -56,7 +56,7 @@ export function HeroWithImage({
               sizes="100vw"
             />
             {/* Overlay */}
-            <div className="absolute inset-0 bg-black/20" />
+            <div className="absolute inset-0 bg-black/30" />
           </div>
         )}
 
@@ -66,14 +66,14 @@ export function HeroWithImage({
             <div className="flex flex-col gap-6 text-balance">
               {subtitle && (
                 <h1 className="text-white">
-                  <span className="border-l-4 border-primary pl-4 text-lg font-medium md:text-xl">
+                  <span className="border-l-4 border-accent pl-4 text-lg font-medium md:text-xl bg-secondary/80 py-2 pr-4 rounded-sm">
                     {subtitle}
                   </span>
                 </h1>
               )}
 
               <span
-                className="font-heading text-3xl leading-tight text-white md:text-4xl lg:text-5xl"
+                className="font-heading text-3xl leading-tight text-white md:text-4xl lg:text-5xl bg-primary/70 px-4 py-3 rounded-sm inline-block"
                 style={{ fontWeight: 700 }}
               >
                 {title}
@@ -87,7 +87,7 @@ export function HeroWithImage({
               <div className="xs:flex-row flex flex-col gap-2 sm:flex-row">
                 <Link
                   href={ctaUrl}
-                  className="group relative flex min-h-12 items-center justify-center rounded-lg bg-primary px-6 py-3 font-medium text-white transition-all ease-in-out hover:rounded-xl hover:bg-primary-hover"
+                  className="group relative flex min-h-12 items-center justify-center rounded-sm bg-accent px-8 py-4 font-bold text-foreground transition-all ease-in-out hover:bg-primary hover:text-white border-2 border-foreground shadow-lg uppercase tracking-wide text-sm"
                 >
                   <span className="flex flex-1 items-center justify-center gap-x-2">
                     <span className="flex flex-row items-center gap-x-[4px]">

@@ -1,7 +1,7 @@
 export const businessInfo = {
   // Core business details
-  name: "Practice Name Chiropractic",
-  tagline: "Quality chiropractic care in Your City",
+  name: "North Pole Wellness & Chiropractic",
+  tagline: "Spreading Holiday Cheer and Wellness Year-Round",
   logo: "/logo.png",
 
   // Contact information
@@ -11,9 +11,9 @@ export const businessInfo = {
 
   // Location
   address: {
-    street: "123 Main Street",
-    area: "", // Optional (e.g., "Building Name" or "Suite 100")
-    city: "Springfield",
+    street: "1225 Candy Cane Lane",
+    area: "Santa's Workshop Plaza", // Optional (e.g., "Building Name" or "Suite 100")
+    city: "Christmas Village",
     state: "CA",
     zip: "12345",
     country: "US",
@@ -47,7 +47,7 @@ export const businessInfo = {
 
   // Site metadata
   url: "https://example.com",
-  description: "Dedicated to helping people achieve a pain-free life through non-invasive healthcare.",
+  description: "Bringing joy and wellness to the community with festive chiropractic care, ensuring everyone feels merry and pain-free during the holiday season and beyond.",
   priceRange: "$$", // $, $$, $$$, or $$$$
 
   // Schema.org types for JSON-LD structured data
@@ -66,7 +66,7 @@ export const businessInfo = {
   maps: {
     apiKey: "AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8",
     // Location name for Google Maps searches
-    locationName: "Sticks and Stones Wellness Hub",
+    locationName: "North Pole Wellness & Chiropractic",
   },
 }
 
